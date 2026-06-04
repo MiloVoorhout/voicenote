@@ -53,13 +53,8 @@ header.site .mark {
   width: 30px;
   height: 30px;
   border-radius: 7px;
-  background: linear-gradient(160deg, var(--accent), #6a5cff);
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  color: #fff;
-  font-weight: 600;
   flex: none;
+  display: block;
 }
 
 header.site a.brand {

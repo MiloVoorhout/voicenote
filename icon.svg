@@ -1,0 +1,18 @@
+<svg width="1024" height="1024" viewBox="0 0 1024 1024" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="VoiceNote">
+  <defs>
+    <linearGradient id="vn-bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#00C3D0"/>
+      <stop offset="1" stop-color="#0088FF"/>
+    </linearGradient>
+  </defs>
+  <rect width="1024" height="1024" rx="230" ry="230" fill="url(#vn-bg)"/>
+  <g transform="translate(512 512) scale(0.9) translate(-512 -512)"
+     stroke="#ffffff" stroke-width="111.505" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M179.25 392.997V630.558"/>
+    <path d="M345.375 313.811V709.189"/>
+    <path d="M511.5 677.071V788.375"/>
+    <path d="M511.5 234.625V508.732"/>
+    <path d="M677.625 313.811V709.189"/>
+    <path d="M843.75 392.997V630.558"/>
+  </g>
+</svg>
